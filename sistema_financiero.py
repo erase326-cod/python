@@ -1,3 +1,6 @@
-usuario = input("operador:")
+usuario = input("usuario:")
 saldo = float(input("ingresar salodo:"))
-print(f"hola señor {usuario} su saldo actual es de: {saldo}")
+print(f"hola {usuario} su saldo actual es de: {saldo}")
+cotizacion_dolar = float(input("ingrese el valor de cotizacion del dolar a la fecha:"))
+print(f"puede comprar:{saldo//cotizacion_dolar} dolares")
+print(f"su saldo restante: {saldo%cotizacion_dolar} pesos")
