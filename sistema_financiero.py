@@ -1,3 +1,4 @@
+COMISION_OPERATIVA = 0.015
 usuario = input("usuario:")
 saldo = float(input("ingresar salodo:"))
 print(f"hola {usuario} su saldo actual es de: {saldo}")
@@ -9,3 +10,8 @@ print("por iregularidades en su pago le recomendamos ingresar dinero a su cuenta
 ingreso_auxiliar = float(input("ingreso extra:"))
 total = resto + ingreso_auxiliar
 print(f"total:{total:.2f}")
+retiro = float(input("ingrese el monto que quiere retirar:"))
+retiro_mas_inpueto = (retiro * COMISION_OPERATIVA) + retiro
+resto_en_cuenta = total - retiro_mas_inpueto
+print(f"retiro mas comicion:{retiro_mas_inpueto}")
+print(f"queda en cuenta {resto_en_cuenta}")
