@@ -1,6 +1,7 @@
 COMISION_OPERATIVA = 0.015
+TASA = 0.5
 usuario = input("usuario:")
-saldo = float(input("ingresar salodo:"))
+saldo = float(input("ingresar saldo:"))
 print(f"hola {usuario} su saldo actual es de: {saldo}")
 cotizacion_dolar = float(input("ingrese el valor de cotizacion del dolar a la fecha:"))
 print(f"puede comprar:{saldo // cotizacion_dolar} dolares")
@@ -15,3 +16,7 @@ retiro_mas_inpueto = (retiro * COMISION_OPERATIVA) + retiro
 resto_en_cuenta = total - retiro_mas_inpueto
 print(f"retiro mas comicion:{retiro_mas_inpueto}")
 print(f"queda en cuenta {resto_en_cuenta}")
+print("con su monto en cuenta puede hacer un rendimiento diario del 5%")
+dias = int(input("ingrese cuanto dias desea invertir: "))
+monto_proyectado = resto_en_cuenta * (1 + TASA / 100) ** dias
+print(f"usted puede ganar: {monto_proyectado:.2f} en {dias} dias")
