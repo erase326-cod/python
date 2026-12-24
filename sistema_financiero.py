@@ -16,7 +16,7 @@ retiro_mas_inpueto = (retiro * COMISION_OPERATIVA) + retiro
 resto_en_cuenta = total - retiro_mas_inpueto
 print(f"retiro mas comicion:{retiro_mas_inpueto}")
 print(f"queda en cuenta {resto_en_cuenta}")
-print("con su monto en cuenta puede hacer un rendimiento diario del 5%")
+print(f"con su monto en cuenta puede hacer un rendimiento diario del {TASA}%")
 dias = int(input("ingrese cuanto dias desea invertir: "))
 monto_proyectado = resto_en_cuenta * (1 + TASA / 100) ** dias
 print(f"usted puede ganar: {monto_proyectado:.2f} en {dias} dias")
