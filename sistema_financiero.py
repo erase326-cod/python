@@ -1,6 +1,7 @@
 # variables constantes 
 COMISION_OPERATIVA = 0.015
 TASA = 0.5
+PERCEPCION_IMPUESTO = 0.08
 
 # primer registro y cotizacion de compra de dolares
 usuario = input("usuario:")
@@ -29,3 +30,11 @@ print(f"con su monto en cuenta puede hacer un rendimiento diario del {TASA}%")
 dias = int(input("ingrese cuanto dias desea invertir: "))
 monto_proyectado = resto_en_cuenta * (1 + TASA / 100) ** dias
 print(f"usted puede ganar: {monto_proyectado:.2f} en {dias} dias")
+
+# quinto registro pago de un factura
+print("se a detectado una factura por pagar")
+factura = float(input("ingrese el monto de la factura:"))
+calculo_impuesto = factura * PERCEPCION_IMPUESTO
+total_a_pagar = calculo_impuesto + factura
+resto = resto_en_cuenta - total_a_pagar
+print(f"a pagado ${total_a_pagar} y queda en cuenta ${resto:.2f}")
