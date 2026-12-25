@@ -41,3 +41,7 @@ print(f"factura: ${factura}")
 print(f"impuesto administrativo (8%): {calculo_impuesto}")
 print(f"total a pagar: ${total_a_pagar}")
 print(f"saldo en cuenta: ${resto_nuevo:.2f}")
+
+#comprobacion de saldo positivo 
+saldo_positivo = resto_nuevo > 0
+print(f"¿Saldo positivo?: {saldo_positivo} | Tipo de dato: {type(saldo_positivo)}")
