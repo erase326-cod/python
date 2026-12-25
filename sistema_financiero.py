@@ -36,5 +36,8 @@ print("se a detectado una factura por pagar")
 factura = float(input("ingrese el monto de la factura:"))
 calculo_impuesto = factura * PERCEPCION_IMPUESTO
 total_a_pagar = calculo_impuesto + factura
-resto = resto_en_cuenta - total_a_pagar
-print(f"a pagado ${total_a_pagar} y queda en cuenta ${resto:.2f}")
+resto_nuevo = resto_en_cuenta - total_a_pagar
+print(f"factura: ${factura}")
+print(f"impuesto administrativo (8%): {calculo_impuesto}")
+print(f"total a pagar: ${total_a_pagar}")
+print(f"saldo en cuenta: ${resto_nuevo:.2f}")
