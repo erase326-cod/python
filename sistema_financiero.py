@@ -45,3 +45,11 @@ print(f"saldo en cuenta: ${resto_nuevo:.2f}")
 #comprobacion de saldo positivo 
 saldo_positivo = resto_nuevo > 0
 print(f"¿Saldo positivo?: {saldo_positivo} | Tipo de dato: {type(saldo_positivo)}")
+
+# cotizacion en euros
+cotizacion_euro = float(input("ingrese la cotizacion del euro actual:"))
+cien_euros = cotizacion_euro * 100
+cantidad_comprar_cien = resto_nuevo // cien_euros
+resto_post_cotizacion = resto_nuevo % cien_euros 
+print (f"puede comprar {cantidad_comprar_cien} billetes de 100 euros")
+print (f"le queda en cuenta {resto_post_cotizacion}") 
