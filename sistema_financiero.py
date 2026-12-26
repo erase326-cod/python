@@ -53,3 +53,9 @@ cantidad_comprar_cien = resto_nuevo // cien_euros
 resto_post_cotizacion = resto_nuevo % cien_euros 
 print(f"puede comprar {cantidad_comprar_cien:.2f} billetes de 100 euros")
 print(f"le queda en cuenta {resto_post_cotizacion:.2f}") 
+
+# codigo de region, sucursal y caja
+codigo_sucursal = int(input("ingrese codigo de region: "))
+codigo_region = codigo_sucursal // 100
+codigo_caja = codigo_sucursal % 100
+print(f"usted esta en la reigon {codigo_sucursal}, en la sucursal {codigo_region}, y tiene la caja abilitada {codigo_caja}")
